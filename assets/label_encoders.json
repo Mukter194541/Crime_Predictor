@@ -1,0 +1,42 @@
+{
+  "location": {
+    "BMP": 0,
+    "Barishal Range": 1,
+    "CMP": 2,
+    "Chittagong Range": 3,
+    "DMP": 4,
+    "Dhaka Range": 5,
+    "GMP": 6,
+    "KMP": 7,
+    "Khulna Range": 8,
+    "Mymensingh Range": 9,
+    "RMP": 10,
+    "RPMP": 11,
+    "Railway Range": 12,
+    "Rajshahi Range": 13,
+    "Rangpur Range": 14,
+    "SMP": 15,
+    "Sylhet Range": 16
+  },
+  "crimetype": {
+    "Assault": 0,
+    "Kidnapping": 1,
+    "Murder": 2,
+    "Rape": 3,
+    "Robbery": 4
+  },
+  "month": {
+    "January": 1,
+    "February": 2,
+    "March": 3,
+    "April": 4,
+    "May": 5,
+    "June": 6,
+    "July": 7,
+    "August": 8,
+    "September": 9,
+    "October": 10,
+    "November": 11,
+    "December": 12
+  }
+}

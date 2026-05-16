@@ -1,0 +1,33 @@
+{
+  "feature_min": [
+    0.0,
+    0.0,
+    1.0,
+    2020.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "feature_max": [
+    16.0,
+    4.0,
+    12.0,
+    2026.0,
+    481.0,
+    100.0,
+    399.3333435058594
+  ],
+  "feature_range": [
+    0.0,
+    1.0
+  ],
+  "features": [
+    "loc_enc",
+    "crime_enc",
+    "month_num",
+    "year",
+    "prev_count",
+    "prev_pct",
+    "rolling_avg_3"
+  ]
+}

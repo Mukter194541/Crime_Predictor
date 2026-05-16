@@ -1,0 +1,59 @@
+name: crime_predictor_app
+description: Bangladesh Crime Prediction App using TFLite ML Model
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  tflite_flutter: ^0.12.1
+  fl_chart: ^0.68.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.6
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/crime_model.tflite
+    - assets/label_encoders.json
+    - assets/scaler_params.json
+    - assets/app_logo.png
+
+  fonts:
+    - family: HankenGrotesk
+      fonts:
+        - asset: assets/fonts/HankenGrotesk-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter_18pt-Regular.ttf
+        - asset: assets/fonts/Inter_18pt-Bold.ttf
+          weight: 700
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono-Regular.ttf
+
+# --- APP ICON & NATIVE SPLASH SCREEN CONFIG ---
+
+# 1. This handles the icon on your phone's home screen
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_logo.png"
+
+flutter_native_splash:
+  color: "#000000"
+  image: "assets/appgit init_logo.png"   # <-- Added .png here
+  android_12:
+    color: "#000000"
+    image: "assets/app_logo.png" # <-- Added .png here
